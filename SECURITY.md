@@ -17,10 +17,12 @@ GIBER is intended for a trusted private hotspot only. It is not designed for pub
 
 ## Report an issue
 
-Until a private reporting channel is configured, contact the maintainer privately. Do not include a real access URL, QR, private key, child image, media filename or other personal information in public issues. Provide version, device/OS, sanitized steps and expected vs observed behavior. A private reporting channel must be configured before publication.
+Report suspected security vulnerabilities privately through [GitHub's vulnerability report form](https://github.com/gibabad/GIBER/security/advisories/new). If the form is unavailable, contact the maintainer privately rather than opening a public issue. Do not include real access URLs, QR codes, private keys, child images, personal media filenames or other personal information in public issues. Include the app version, device/OS, sanitized steps, impact and expected vs observed behavior.
 
 ## Validation status
 
 The v0.9.0 direct-IP HTTPS smoke run reported 16/16 PASS (valid TLS, CSP nonce freshness and request handling, denied invalid tokens/hosts/origins/headers and methods). User functional regression results also passed. These are limited checks on one installation, not a comprehensive security assessment. Dependency vulnerabilities, complete repository history and additional devices still require review.
 
 The v0.9.2 regression on the original tablet also reported 16/16 PASS for the direct-IP HTTPS smoke test. On 2026-12-17 the resolved dependency advisory query returned no OSV matches for 195 queried coordinates, and Gitleaks reported no findings in the reviewed v0.9.2 source snapshot. These scoped results are not a guarantee of security. Version 1.0.0 changes release metadata, documentation and display-only version labels, not the HTTPS policy, playback/camera logic or dependencies.
+
+For release 1.0.0 (versionCode 26), the original tablet passed the reported signed-update, HTTPS, media/camera, persistence and direct-IP smoke regression checks (16/16 PASS). The clean source candidate also passed a Gitleaks scan. These results do not certify security or compatibility on other hardware.
