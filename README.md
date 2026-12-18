@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md) · [Release checklist](docs/RELEASE_CHECKLIST.md)
 
-GIBER turns an Android tablet into a local video player controlled from a phone browser. It is designed to work over a private Android hotspot, without a cloud account or subscription. An optional camera preview is available with explicit permission on the tablet.
+GIBER turns a basic Android tablet into a local video player controlled from a phone browser. It is designed to work over a private Android hotspot, without a cloud account or subscription. An optional camera preview is available with explicit permission on the tablet.
 
 **Version:** 1.0.0 — first source release. Based on the physically tested v0.9.2 release candidate; no new runtime functionality. Other hardware and Android builds require independent validation.
 
