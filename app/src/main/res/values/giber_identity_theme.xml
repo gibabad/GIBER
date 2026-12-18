@@ -1,0 +1,4 @@
+<resources><style name="Theme.Giber.Identity" parent="@style/Theme.GiberMediaSystem.NoActionBar">
+    <item name="android:windowSplashScreenBackground">@color/giber_identity_background</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/giber_identity_foreground</item>
+</style></resources>

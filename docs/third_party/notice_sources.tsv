@@ -1,0 +1,9 @@
+source	archive_entry	sha256	repository_path
+org.bouncycastle:bcpkix-jdk18on:1.87/bcpkix-jdk18on-1.87.jar	META-INF/LICENSE.md	0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd	docs/third_party/runtime/org.bouncycastle/bcpkix-jdk18on/1.87/0e01f1549c9022f4_LICENSE.md
+org.bouncycastle:bcprov-jdk18on:1.87/bcprov-jdk18on-1.87.jar	META-INF/LICENSE.md	0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd	docs/third_party/runtime/org.bouncycastle/bcprov-jdk18on/1.87/0e01f1549c9022f4_LICENSE.md
+org.bouncycastle:bcutil-jdk18on:1.87/bcutil-jdk18on-1.87.jar	META-INF/LICENSE.md	0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd	docs/third_party/runtime/org.bouncycastle/bcutil-jdk18on/1.87/0e01f1549c9022f4_LICENSE.md
+org.slf4j:slf4j-api:2.0.7/slf4j-api-2.0.7.jar	META-INF/LICENSE.txt	226597f6ed1ff28910719f4c03264ec30d9c7e8636094649763c0166f6a02dcc	docs/third_party/runtime/org.slf4j/slf4j-api/2.0.7/226597f6ed1ff289_LICENSE.txt
+gradle/wrapper/gradle-wrapper.jar	META-INF/LICENSE	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	docs/third_party/gradle-wrapper/0d542e0c8804e39a_LICENSE
+https://raw.githubusercontent.com/jmdns/jmdns/v3.6.3/NOTICE.txt	(upstream text)	4fce3bc043f1f950be796ecae804e0d26765343a49af11b23d62a3328f4c0d11	docs/third_party/upstream/JmDNS-3.6.3-NOTICE.txt
+https://raw.githubusercontent.com/zxing/zxing/zxing-3.5.3/NOTICE	(upstream text)	4db4b60aace29ec6c5c4f13ca9cac1930d3c0c54bcc67dceead0c10771120e66	docs/third_party/upstream/ZXing-3.5.3-NOTICE.txt
+https://raw.githubusercontent.com/zxing/zxing/zxing-3.5.3/LICENSE	(upstream text)	3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f	docs/third_party/upstream/ZXing-3.5.3-LICENSE.txt

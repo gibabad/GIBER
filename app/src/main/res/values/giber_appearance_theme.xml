@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Giber.Appearance.Light" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#005782</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F5F8FB</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#F5F8FB</item>
+        <item name="android:windowSplashScreenBackground">@color/giber_identity_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/giber_identity_foreground</item>
+    </style>
+</resources>
